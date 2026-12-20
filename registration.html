@@ -1,0 +1,99 @@
+
+### `registration.html`
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAN – Anmeldung</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">PLAN</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="index.html">Startseite</a>
+        <a href="meetings.html" class="active">Treffen</a>
+        <a href="history.html">Geschichte</a>
+        <a href="activities.html">Aktivitäten</a>
+        <a href="tips.html">Tipps</a>
+        <a href="contact.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero-meetings">
+    <div class="hero-overlay">
+      <h1>Anmeldung</h1>
+    </div>
+  </section>
+
+  <main class="container content-section">
+    <section class="card">
+      <h2 class="section-heading-left">Nächstes Treffen</h2>
+      <p><strong>Datum:</strong> <span id="meeting-date">Wird geladen…</span></p>
+      <p><strong>Uhrzeit:</strong> 18:00 – 19:30 Uhr</p>
+      <p><strong>Ort:</strong> KISS, Tübinger Straße 15, 70174 Stuttgart</p>
+      <p><a href="meetings.html">Zu den Teilnahmeregeln</a></p>
+    </section>
+
+    <section id="anmeldung" class="card">
+      <h2 class="section-heading-left">Anmeldung zum nächsten Treffen</h2>
+      <form id="registration-form">
+        <div class="form-group">
+          <label for="name">Vorname / Nickname *</label>
+          <input type="text" id="name" name="name" required autocomplete="given-name" placeholder="z. B. Alex">
+        </div>
+
+        <div class="form-group">
+          <label for="status">Status *</label>
+          <select id="status" name="status" required>
+            <option value="Zusage">Ich komme (Zusage)</option>
+            <option value="Unsicher">Vielleicht (Unsicher)</option>
+            <option value="Absage">Ich kann nicht (Absage)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Kommentar (optional)</label>
+          <input type="text" id="comment" name="comment" placeholder="z. B. komme 10 Min. später">
+        </div>
+
+        <button type="submit" id="submit-btn" class="btn-cta">Absenden</button>
+        <p id="form-message" class="status-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2 class="section-heading-left" style="margin: 0;">Teilnehmerliste</h2>
+        <button type="button" id="refresh-btn" class="btn-secondary">Aktualisieren</button>
+      </div>
+      <div id="list-status" class="status-message"></div>
+      <table class="participants-table" aria-label="Teilnehmerliste">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Status</th>
+            <th>Kommentar</th>
+          </tr>
+        </thead>
+        <tbody id="participants-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-label">Mitmachen:</span>
+      <a href="registration.html" class="btn-cta">Anmeldung zum nächsten Treffen</a>
+      <a href="https://www.kiss-stuttgart.de/" target="_blank" rel="noopener noreferrer" class="btn-cta">KISS Stuttgart</a>
+      <a href="mailto:plan2017@outlook.de?subject=Abmeldung%20Mailingliste" class="btn-cta">Abmeldung von der Mailingliste</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

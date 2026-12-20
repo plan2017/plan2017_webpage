@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+*.tmp
+
+# Environment & local secrets (never commit credentials to a public repo)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+
+# Optional local Node/build artifacts (if tooling is added later)
+node_modules/
+dist/
+
+# Local folders
+_local/
