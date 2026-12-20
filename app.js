@@ -1,5 +1,5 @@
 // Replace with your deployed Google Apps Script Web App URL (/exec)
-const API_URL = "https://script.google.com/macros/s/AKfycbwiZQNTF3uipnYLKdJQnl1AG2kwVzLYoST0R3D2wJoOxZfkp06YVdEFPOJrVzDSRoZpTg/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbx9Jh1y4Z6aWwwi-p6JBdMdm4R4BLcdzO1d1odOBR1geLhi9uVJFDigosPipwD6yUizRg/exec";
 
 const meetingDateEl = document.getElementById("meeting-date");
 const participantsBody = document.getElementById("participants-body");
