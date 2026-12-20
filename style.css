@@ -575,20 +575,19 @@ button:disabled {
 }
 
 .footer-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 18rem);
   align-items: center;
-  justify-content: flex-end;
+  justify-content: end;
   gap: 0.5rem 1rem;
 }
 
-.footer-inner a + a {
-  background: transparent;
-  color: var(--color-accent-dark);
-  padding-inline: 0.75rem;
-}
-
-.footer-inner a + a:hover {
-  background: #eef4ef;
+.footer-inner .btn-cta {
+  width: 100%;
+  min-height: 2.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Responsive */
@@ -659,10 +658,6 @@ button:disabled {
     font-size: 0.82rem;
     line-height: 1.25;
     padding: 0.6rem 0.5rem;
-  }
-
-  .footer-inner a + a {
-    padding-inline: 0.4rem;
   }
 
   .meeting-intro,
