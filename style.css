@@ -581,12 +581,6 @@ button:disabled {
   gap: 0.5rem 1rem;
 }
 
-.footer-label {
-  margin-right: auto;
-  font-weight: 600;
-  font-size: 1rem;
-}
-
 .footer-inner a + a {
   background: transparent;
   color: var(--color-accent-dark);
@@ -600,7 +594,7 @@ button:disabled {
 /* Responsive */
 @media (max-width: 760px) {
   :root {
-    --footer-height: 10rem;
+    --footer-height: 7.5rem;
   }
 
   .container {
@@ -657,18 +651,8 @@ button:disabled {
 
   .footer-inner {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.25rem 0.5rem;
-  }
-
-  .footer-label,
-  .footer-inner a:first-of-type {
-    grid-column: 1 / -1;
-  }
-
-  .footer-label {
-    font-size: 0.85rem;
-    margin: 0;
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
   }
 
   .footer-inner .btn-cta {
@@ -689,7 +673,7 @@ button:disabled {
 
 @media (max-width: 380px) {
   :root {
-    --footer-height: 11rem;
+    --footer-height: 8rem;
   }
 
   .container {
