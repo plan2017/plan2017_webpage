@@ -9,7 +9,10 @@
 <body>
   <header class="top-nav">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">PLAN</a>
+      <a href="index.html" class="brand" aria-label="PLAN – Psychosomatik das Leben dANach">
+        <span class="brand-acronym" aria-hidden="true"><span class="brand-p">P</span><span class="brand-l">L</span><span class="brand-an">AN</span></span>
+        <span class="brand-expansion" aria-hidden="true"><span class="brand-p">P</span>sychosomatik das <span class="brand-l">L</span>eben d<span class="brand-an">AN</span>ach</span>
+      </a>
       <nav aria-label="Hauptnavigation">
         <a href="index.html">Startseite</a>
         <a href="meetings.html">Treffen</a>
@@ -22,7 +25,7 @@
     </div>
   </header>
 
-  <section class="hero">
+  <section class="hero hero-contact">
     <div class="hero-overlay">
       <h1>Kontakt</h1>
     </div>
@@ -32,38 +35,17 @@
     <section class="card contact-card">
       <h2 class="section-heading-left">Kontaktaufnahme</h2>
       <p>
-        Du kannst uns hier direkt eine Nachricht senden oder eine E-Mail an
-        <a href="mailto:plan2017@outlook.de">plan2017@outlook.de</a> schreiben.
+        Schreib uns eine E-Mail an
+        <a href="mailto:plan2017@outlook.de">plan2017@outlook.de</a>.
       </p>
-
-      <form id="contact-form">
-        <div class="form-group">
-          <label for="contact-message">Nachricht: *</label>
-          <textarea
-            id="contact-message"
-            name="message"
-            rows="5"
-            required
-            placeholder="Deine Nachricht an uns…"
-          ></textarea>
-        </div>
-
-        <div class="form-actions">
-          <button type="submit" id="contact-submit-btn" class="btn-cta">Senden</button>
-          <button type="reset" class="btn-text">Alle Eingaben löschen</button>
-        </div>
-        <p id="contact-status" class="status-message" role="status" aria-live="polite"></p>
-      </form>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="registration.html#anmeldung" class="btn-cta">Anmeldung zum nächsten Treffen</a>
+      <a href="registration.html" class="btn-cta">Anmeldung zum nächsten Treffen</a>
       <a href="mailto:plan2017@outlook.de?subject=Abmeldung%20Mailingliste" class="btn-cta">Abmeldung von der Mailingliste</a>
     </div>
   </footer>
-
-  <script src="contact.js"></script>
 </body>
 </html>
